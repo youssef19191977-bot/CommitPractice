@@ -16,5 +16,6 @@ class Program
         Console.WriteLine("Student: Youssef");
         Console.WriteLine("Favorite Language: C#");
         Console.WriteLine("Mini Challenge Completed!");
+        Console.WriteLine("Goal: Learn Git");
     }
 }
