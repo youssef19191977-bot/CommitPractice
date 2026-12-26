@@ -13,5 +13,8 @@ class Program
         Console.WriteLine(a/b);
         Console.WriteLine("From GitHub");
         Console.WriteLine("Pick");
+        Console.WriteLine("Student: Youssef");
+        Console.WriteLine("Favorite Language: C#");
+        Console.WriteLine("Mini Challenge Completed!");
     }
 }
