@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Calculator")
+        Console.WriteLine("From master")
         int a=20;
         int b=5;
 
