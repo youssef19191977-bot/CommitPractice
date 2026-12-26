@@ -12,5 +12,6 @@ class Program
         Console.WriteLine(a+b);
         Console.WriteLine(a/b);
         Console.WriteLine("From GitHub");
+        Console.WriteLine("Pick");
     }
 }
