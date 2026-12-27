@@ -17,5 +17,6 @@ class Program
         Console.WriteLine("Favorite Language: C#");
         Console.WriteLine("Mini Challenge Completed!");
         Console.WriteLine("Goal: Learn Git");
+        Console.WriteLine("Alias");
     }
 }
